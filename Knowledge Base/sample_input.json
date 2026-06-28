@@ -1,0 +1,68 @@
+{
+  "presets": [
+    {
+      "label": "2BHK — 30×40 ft, North Facing",
+      "data": {
+        "plot_size":    "30x40 feet",
+        "bhk":          "2BHK",
+        "floors":       1,
+        "facing":       "North",
+        "family_size":  3,
+        "requirements": [
+          "1 Master Bedroom",
+          "1 Bedroom",
+          "1 Kitchen",
+          "1 Dining Room",
+          "1 Living Room",
+          "1 Bathroom",
+          "1 Toilet",
+          "1 Pooja Room"
+        ],
+        "style": "Modern Indian"
+      }
+    },
+    {
+      "label": "3BHK — 40×60 ft, East Facing",
+      "data": {
+        "plot_size":    "40x60 feet",
+        "bhk":          "3BHK",
+        "floors":       1,
+        "facing":       "East",
+        "family_size":  5,
+        "requirements": [
+          "1 Master Bedroom",
+          "2 Bedrooms",
+          "1 Kitchen",
+          "1 Dining Room",
+          "1 Living Room",
+          "2 Bathrooms",
+          "1 Pooja Room",
+          "1 Store Room"
+        ],
+        "style": "Traditional"
+      }
+    },
+    {
+      "label": "4BHK — 60×80 ft, North Facing",
+      "data": {
+        "plot_size":    "60x80 feet",
+        "bhk":          "4BHK",
+        "floors":       2,
+        "facing":       "North",
+        "family_size":  6,
+        "requirements": [
+          "1 Master Bedroom",
+          "3 Bedrooms",
+          "1 Kitchen",
+          "1 Dining Room",
+          "1 Living Room",
+          "3 Bathrooms",
+          "1 Pooja Room",
+          "1 Store Room",
+          "1 Garage"
+        ],
+        "style": "Modern"
+      }
+    }
+  ]
+}

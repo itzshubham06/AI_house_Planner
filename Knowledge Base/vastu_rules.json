@@ -1,0 +1,100 @@
+{
+  "entrance": {
+    "best":   ["North", "East", "North-East"],
+    "avoid":  ["South", "South-West"],
+    "notes":  "Main door should face North or East for positive energy flow."
+  },
+  "living_room": {
+    "zone":   "North-East",
+    "also_ok": ["North", "East"],
+    "avoid":  ["South-West"],
+    "notes":  "Keep it clutter-free and well-lit. Avoid heavy furniture in North-East."
+  },
+  "master_bedroom": {
+    "zone":   "South-West",
+    "also_ok": ["South", "West"],
+    "avoid":  ["North-East", "South-East"],
+    "notes":  "Head of the family sleeps here. Head while sleeping should point South or East."
+  },
+  "bedroom_2": {
+    "zone":   "South",
+    "also_ok": ["West", "North-West"],
+    "avoid":  ["North-East"],
+    "notes":  "Guest or children room. North-West is fine for guests."
+  },
+  "bedroom_3": {
+    "zone":   "North-West",
+    "also_ok": ["West"],
+    "avoid":  ["South-West"],
+    "notes":  "Suitable for children or guests."
+  },
+  "kitchen": {
+    "zone":   "South-East",
+    "also_ok": ["North-West"],
+    "avoid":  ["North-East", "South-West", "North"],
+    "notes":  "Agni (fire) corner. Cook facing East. Never place kitchen in North-East."
+  },
+  "dining_room": {
+    "zone":   "West",
+    "also_ok": ["East", "North"],
+    "avoid":  ["South"],
+    "notes":  "Should be adjacent to the Kitchen. West direction promotes satisfaction."
+  },
+  "bathroom_master": {
+    "zone":   "South-East",
+    "also_ok": ["North-West"],
+    "avoid":  ["North-East", "South-West"],
+    "notes":  "Attached master bathroom. Drain water should flow North or East."
+  },
+  "bathroom_common": {
+    "zone":   "North-West",
+    "also_ok": ["South-East"],
+    "avoid":  ["North-East", "South-West", "Center"],
+    "notes":  "Common bathroom. Must not share wall with Kitchen or Pooja Room."
+  },
+  "pooja_room": {
+    "zone":   "North-East",
+    "also_ok": ["East"],
+    "avoid":  ["South", "West", "South-West"],
+    "notes":  "Most sacred zone. Never place under staircase or above/below toilet."
+  },
+  "store_room": {
+    "zone":   "South",
+    "also_ok": ["West", "South-West"],
+    "avoid":  ["North-East", "Center"],
+    "notes":  "Heavy storage items should be in South or West. Avoid North-East."
+  },
+  "garage": {
+    "zone":   "South-East",
+    "also_ok": ["North-West"],
+    "avoid":  ["North-East", "South-West"],
+    "notes":  "Vehicles parked in South-East. Entry from North or East is ideal."
+  },
+  "staircase": {
+    "zone":   "South",
+    "also_ok": ["West", "South-West"],
+    "avoid":  ["North-East", "Center", "North"],
+    "notes":  "Stairs should always go clockwise. Avoid center of house (Brahmasthan)."
+  },
+  "brahmasthan": {
+    "zone":   "Center",
+    "rule":   "Keep center of house open and free of heavy structures or columns.",
+    "notes":  "The Brahmasthan is the energy core of the house. Must remain light and open."
+  },
+  "general_rules": [
+    "Rooms must not overlap.",
+    "All rooms must fit within the plot boundaries.",
+    "Bathrooms must not share walls with the Kitchen.",
+    "Bathrooms must not be directly above or below the Pooja Room.",
+    "The Pooja Room must never be placed in a bedroom.",
+    "Living Room should be near the main entrance.",
+    "Kitchen must be adjacent to the Dining Room.",
+    "Heavy rooms (Master Bedroom, Store) should be in South or West.",
+    "Light rooms (Pooja, Living) should be in North or East.",
+    "The center of the house (Brahmasthan) must remain free of walls or heavy objects.",
+    "Water sources (overhead tank) should be in South-West at height.",
+    "Underground water (sump) should be in North-East.",
+    "Windows on North and East walls maximise morning light — preferred.",
+    "Avoid beams directly over beds, dining tables, or seating areas."
+  ]
+}
