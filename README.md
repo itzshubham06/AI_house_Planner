@@ -22,33 +22,6 @@ An AI-powered Python application that generates intelligent 2D house floor plans
 * NumPy
 * JSON
 
-## 🚀 Installation
-
-1. Clone the repository:
-
-```bash
-git clone https://github.com/itzshubham06/AI_house_Planner.git
-cd AI_house_Planner
-```
-
-2. Install the required packages:
-
-```bash
-pip install -r requirements.txt
-```
-
-3. Create a `.env` file and add your Gemini API key:
-
-```env
-GEMINI_API_KEY=YOUR_GEMINI_API_KEY
-```
-
-4. Run the application:
-
-```bash
-streamlit run app.py
-```
-
 ## 📁 Project Structure
 
 ```
@@ -79,7 +52,5 @@ AI_house_Planner/
 * Multi-floor Planning
 * PDF/DWG Export
 * Interior Design Suggestions
-
-## 📄 License
 
 This project is intended for educational and research purposes.
